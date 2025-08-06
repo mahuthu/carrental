@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Calendar, MapPin, Users, Car, Star, Phone, Mail, Clock, Shield, CreditCard, CheckCircle, Menu, X, ChevronDown, ArrowRight } from 'lucide-react';
+import { Calendar, MapPin, Users, Car, Star, Phone, Mail, Clock, Shield, CreditCard, CheckCircle, Menu, X, ArrowRight } from 'lucide-react';
 
 export default function CarHireLanding() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
